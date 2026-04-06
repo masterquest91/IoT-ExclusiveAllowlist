@@ -1,0 +1,10 @@
+# Title: IoT Exclusive Allow List
+# Description: Only domains here are allowed to be accessed by IoT
+# Homepage: https://github.com/masterquest91/IoT-ExclusiveAllowlist/
+# License: MIT
+# Last modified: 2026-04-06 05:38:34 UTC
+# Format: hosts
+# Entries: 1
+# URL: 
+
+192.168.5.53 zt.diaz.world
